@@ -1,19 +1,19 @@
-# Cybersecurity Home Lab
+# FinaSec Cybersecurity Home Lab
 
 **Francisca Tupkeyi | Windows hardening, security auditing, and vulnerability assessment**
 
 ## Overview
 
-This repository documents my Windows 11 ARM home lab and a separate collection of guided Windows 7 security labs. The work covers virtual machine setup, authentication controls, logon auditing, vulnerability assessment, controlled exploitation testing, and firewall validation.
+I maintain a Windows 11 ARM virtual lab for endpoint hardening and security monitoring. This repository records the configuration baseline, validation evidence, and related authorized security assessments performed in a separate training environment.
 
 ## Start here
 
 | Work | Focus | Documentation |
 | --- | --- | --- |
 | Windows 11 hardening | Logon auditing and account lockout configuration | [Hardening walkthrough](windows-hardening/README.md) |
-| Lab 3: Windows 7 assessment | Nessus results and MS17-010 finding review | [Assessment walkthrough](labs/windows7-security/03-nessus-assessment/README.md) |
-| Lab 4: Exploitation testing | Controlled SMB testing and session validation | [Testing walkthrough](labs/windows7-security/04-exploitation-testing/README.md) |
-| Lab 6: Firewall validation | Firewall rules and scan comparison | [Firewall walkthrough](labs/windows7-security/06-firewall-validation/README.md) |
+| Windows 7 vulnerability assessment | Nessus results and MS17-010 finding review | [Assessment walkthrough](labs/windows7-security/03-nessus-assessment/README.md) |
+| SMB security validation | Controlled SMB testing and session validation | [Testing walkthrough](labs/windows7-security/04-exploitation-testing/README.md) |
+| Firewall control validation | Firewall rules and scan comparison | [Firewall walkthrough](labs/windows7-security/06-firewall-validation/README.md) |
 | Network discovery and asset inventory | Host discovery, Nmap scan comparison, and topology mapping | [Part 1 walkthrough](labs/network-discovery/part-1/README.md) |
 | Proxmox backup and recovery | Ubuntu VM backup, restore, and snapshot rollback | [Proxmox recovery project](https://github.com/FinaSec/proxmox-backup-and-recovery) |
 
@@ -41,13 +41,13 @@ This repository documents my Windows 11 ARM home lab and a separate collection o
 
 Use the configured auditing to review authentication events, test detection use cases, and practice incident investigations. These are development goals; completed work is linked above.
 
-## Guided Windows 7 security labs
+## Controlled legacy Windows security assessments
 
 The Kali Linux and Windows 7 walkthroughs describe a separate training environment from the Windows 11 ARM setup. Each walkthrough records its observations, screenshots, and limitations.
 
-## Complete security lab index
+## Cross-platform assessment index
 
-Labs 1, 2, and 5 are in my Metasploitable repository; Labs 3, 4, and 6 are in this repository. The numbering follows the training sequence.
+The following linked evidence covers Linux, web application, and Windows security assessments. Original folder numbering is retained for traceability.
 
 | Lab | Walkthrough |
 | --- | --- |
