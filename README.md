@@ -8,7 +8,7 @@ I maintain a Windows 11 ARM virtual lab for endpoint hardening and security moni
 
 ## FinaSec Lab 001 — Investigating Suspicious Login Attempts
 
-[**Watch the full technical walkthrough on LinkedIn**](https://www.linkedin.com/feed/update/urn:li:activity:7544586593169321984/) · 6:08
+[**Watch the full technical walkthrough on LinkedIn**](https://www.linkedin.com/feed/update/urn:li:activity:7544816766414348288/) · 6:08
 
 This video explains an authentication-monitoring workflow using Windows 11 Security Event IDs 4624 (successful logon) and 4625 (failed logon), account lockout controls, Splunk search concepts, and SOC triage considerations. It builds on the documented Windows hardening baseline. The walkthrough explains the investigation process; captured authentication-event evidence and Splunk test results are a planned extension of the lab.
 
